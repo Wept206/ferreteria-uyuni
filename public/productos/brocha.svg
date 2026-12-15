@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs><radialGradient id="bg" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eeeef0"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#d9dade" stroke-width="1" opacity=".5"/></pattern></defs>
+<rect width="600" height="600" fill="url(#bg)"/><rect width="600" height="600" fill="url(#grid)"/>
+<ellipse cx="300" cy="500" rx="190" ry="22" fill="#1b1c20" opacity=".12"/>
+<g transform="rotate(-25 300 300)"><rect x="275" y="60" width="50" height="210" rx="24" fill="#a8721f"/><circle cx="300" cy="90" r="10" fill="url(#bg)"/><rect x="220" y="260" width="160" height="60" rx="6" fill="#8d919b"/><rect x="220" y="260" width="160" height="16" fill="#b7b9c0"/>
+<path d="M225 320 h150 v130 q-75 20 -150 0z" fill="#42444c"/><path d="M225 410 h150 v40 q-75 20 -150 0z" fill="#f15a0f"/></g></svg>

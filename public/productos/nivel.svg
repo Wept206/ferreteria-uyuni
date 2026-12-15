@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs><radialGradient id="bg" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eeeef0"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#d9dade" stroke-width="1" opacity=".5"/></pattern></defs>
+<rect width="600" height="600" fill="url(#bg)"/><rect width="600" height="600" fill="url(#grid)"/>
+<ellipse cx="300" cy="500" rx="190" ry="22" fill="#1b1c20" opacity=".12"/>
+<rect x="70" y="250" width="460" height="100" rx="10" fill="#f15a0f"/><rect x="70" y="250" width="460" height="22" rx="8" fill="#fb7a2e"/><rect x="70" y="320" width="460" height="30" rx="8" fill="#d6480a"/>
+<rect x="90" y="272" width="80" height="48" rx="6" fill="#2c2e34"/><rect x="100" y="282" width="60" height="28" rx="14" fill="#b6e36a"/><circle cx="130" cy="296" r="8" fill="#ffffff" opacity=".8"/><rect x="260" y="272" width="80" height="48" rx="6" fill="#2c2e34"/><rect x="270" y="282" width="60" height="28" rx="14" fill="#b6e36a"/><circle cx="300" cy="296" r="8" fill="#ffffff" opacity=".8"/><rect x="430" y="272" width="80" height="48" rx="6" fill="#2c2e34"/><rect x="440" y="282" width="60" height="28" rx="14" fill="#b6e36a"/><circle cx="470" cy="296" r="8" fill="#ffffff" opacity=".8"/></svg>

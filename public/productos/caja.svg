@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs><radialGradient id="bg" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eeeef0"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#d9dade" stroke-width="1" opacity=".5"/></pattern></defs>
+<rect width="600" height="600" fill="url(#bg)"/><rect width="600" height="600" fill="url(#grid)"/>
+<ellipse cx="300" cy="500" rx="190" ry="22" fill="#1b1c20" opacity=".12"/>
+<path d="M150 230 l150 -70 l150 70 v190 l-150 70 l-150 -70z" fill="#c9a46b"/><path d="M150 230 l150 70 l150 -70 l-150 -70z" fill="#ddbd86"/><path d="M300 300 v190 l150 -70 v-190z" fill="#b38b4f"/>
+<path d="M225 195 l150 70 v50 l-30 14 v-48 l-150 -70z" fill="#f15a0f" opacity=".85"/><text x="220" y="390" font-family="Arial" font-weight="800" font-size="28" fill="#8a6a3a" transform="rotate(25 220 390)">FERRETERÍA</text></svg>

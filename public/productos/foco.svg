@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs><radialGradient id="bg" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eeeef0"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#d9dade" stroke-width="1" opacity=".5"/></pattern></defs>
+<rect width="600" height="600" fill="url(#bg)"/><rect width="600" height="600" fill="url(#grid)"/>
+<ellipse cx="300" cy="500" rx="190" ry="22" fill="#1b1c20" opacity=".12"/>
+<circle cx="300" cy="230" r="130" fill="#fff6d6"/><circle cx="300" cy="230" r="130" fill="none" stroke="#f5c400" stroke-width="6" opacity=".6"/><circle cx="260" cy="190" r="34" fill="#fff" opacity=".8"/>
+<path d="M230 330 h140 v40 h-140z" fill="#ffffff" stroke="#d9dade" stroke-width="4"/><rect x="240" y="380" width="120" height="18" rx="6" fill="#8d919b"/><rect x="240" y="402" width="120" height="18" rx="6" fill="#8d919b"/><rect x="240" y="424" width="120" height="18" rx="6" fill="#8d919b"/><path d="M270 444 h60 l-12 30 h-36z" fill="#2c2e34"/></svg>
